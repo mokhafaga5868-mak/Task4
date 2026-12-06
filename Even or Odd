@@ -1,0 +1,30 @@
+#include <iostream>
+#include <cmath>
+#include <string>
+#include <algorithm>
+using namespace std ;
+
+int main () {
+   int N ;
+    cout << "Enter N: " ;
+    cin >> N ;
+    cout << "\n" ;
+    int Even_Count = 0;
+    int Odd_Count = 0 ;
+    string check = "Odd" ;
+    for (int i = 1 ; i <= N ; i++) {
+        if (i % 2 == 0) {
+            check = "Even"  ;
+            Even_Count++ ;
+        }
+        else {
+            check = "Odd" ;
+            Odd_Count++ ;
+        }
+        cout << i << " - " << check << "\n" ;
+    }
+    cout << "\n" ;
+    cout << "Even Count: " << Even_Count << "\n" ;
+    cout << "Odd Count: " << Odd_Count << "\n" ;
+    return 0 ;
+}
